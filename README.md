@@ -22,7 +22,6 @@ https://scratch.wistia.com/medias/71rfiy7brh
 
 <details>
 <summary>uitwerking: achtergrond bewegen (stap2)</summary>
-
-![Scratch: stap2](<img width="365" height="402" alt="image" src="https://github.com/user-attachments/assets/ae6c3ab1-7d2a-4c36-baaf-4b65f56a91b1" />)
+https://github.com/user-attachments/assets/ae6c3ab1-7d2a-4c36-baaf-4b65f56a91b1
 
 </details>
