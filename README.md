@@ -1,4 +1,4 @@
-# kerstman wilde rit
+# kerstmans wilde rit
 
 We gaan een spel maken waarbij de kerstman vliegt en cadeaus moet vangen. Dit project is in stappen op te bouwen. Als je de achtergrond en kerstman klaar hebt kun je zelf kiezen welke volgende stap je wilt maken.
 
@@ -31,8 +31,12 @@ https://github.com/user-attachments/assets/ae6c3ab1-7d2a-4c36-baaf-4b65f56a91b1
 # Kerstman
 De kerstman mag door het hele scherm bewegen. We besturen de kerstman met de pijltjes toetsen. De kerstman kan alle kanten op bewegen met stapjes van 5.
 
+# cadeaus
+De cadeaus vliegen van rechts naar links. Dit doen ze steeds vanaf een ander positie. 
+> We gebruiken een eigen gemaakt code-blok, om de positie van een nieuwe cadeau te bepalen. Dit code-blok kunnen we in onze eigen code hergebruiken.
 
-# Pakjes
+
+
 
 # Levels en gemiste cadeaus 
 
