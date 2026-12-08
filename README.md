@@ -1,4 +1,4 @@
-# kerstmans wilde rit
+# kerstman's wilde rit
 
 We gaan een spel maken waarbij de kerstman vliegt en cadeaus moet vangen. Dit project is in stappen op te bouwen. Als je de achtergrond en kerstman klaar hebt kun je zelf kiezen welke volgende stap je wilt maken.
 
