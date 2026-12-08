@@ -28,24 +28,16 @@ https://scratch.wistia.com/medias/71rfiy7brh
 https://github.com/user-attachments/assets/ae6c3ab1-7d2a-4c36-baaf-4b65f56a91b1
 </details>
 
+## stap 3: Een achtergrond verschillende uiterlijken geven (optioneel)
+
+
 # Kerstman
 De kerstman mag door het hele scherm bewegen. We besturen de kerstman met de pijltjes toetsen. De kerstman kan alle kanten op bewegen met stapjes van 5.
 
 # cadeaus
 De cadeaus vliegen van rechts naar links. Dit doen ze steeds vanaf een ander positie. 
-> We gebruiken een eigen gemaakt code-blok, om de positie van een nieuwe cadeau te bepalen. Dit code-blok kunnen we in onze eigen code hergebruiken.
+> We gebruiken een eigen gemaakt code-blok, om de positie van een nieuwe cadeau te bepalen. Dit code-blok kunnen we in onze eigen code hergebruiken. Dit code-blok vind je bij 'Mijn Blokken'
 
-
-
-
-# Levels en gemiste cadeaus 
-
-# Sneeuw (optioneel)
-We gaan het laten sneeuwen. Om dit te doen maken we van de programmeer functie kloon gebruik. Deze vind je bij besturen.
-
-
-
-# stap X: pakje laten vliegen
 x-positie is altijd 0), y-positie 
 -- 180
 |
@@ -54,3 +46,14 @@ x-positie is altijd 0), y-positie
 |
 |
 -- -180
+
+# Levels en gemiste cadeaus (optioneel)
+TODO
+
+# Sneeuw (optioneel)
+We gaan het laten sneeuwen. 
+> Om te zorgen voor heel veel sneeuw gaan we van de programmeerfunctie kloon gebruik. Deze functie vind je bij 'Besturen'.
+
+
+
+
