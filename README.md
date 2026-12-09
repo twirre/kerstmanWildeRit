@@ -32,13 +32,13 @@ Let op. We maken een achtergrond maar hiervoor gebruiken we een sprite. Dit doen
 
 <details>
 <summary>Achtergrond tekenen</summary>
-TODO: UITWERKEN 
+<img src="./achtergronden/SprintAchtergrondUiterlijk1.png" alt="Uiterlijk Achtergrond1">
 </details>
 
 ## stap 2.2 achtergrond laten bewegen
 Om de achtergrond te laten bewegen, gaan we de sprite steeds een beetje opschuiven. Dit doen we door een herhaalblok te gebruiken en de x-positie steeds een beetje te veranderen. 
 
-Scratch kent de x-positie, zoals hieronder getekend. We willen de achtergrond van links naar rechts laten bewegen. Dus van x-480 naar x=-480. Dit doen we met stapjes van 5. Omdat we van een hoog getal naar een laag getaal gaan zetten we er een min teken voor. Stapjes van -5.
+Scratch kent de x-positie, zoals hieronder getekend. We willen de achtergrond van links naar rechts laten bewegen. Dus van x-480 naar x=-480. Dit doen we met stapjes van 5. Omdat we van een hoog getal naar een laag getaal gaan zetten we er een min teken voor. Stapjes van -5. De volgende stap is om een  doorlopende achtergrond te krijgen. Dit doe je door de achtergrond sprite te dupliceren en andere start coordinaten te geven.  
 
 <details>
 <summary>x-coordinaat bepaling, achtergrond</summary>
@@ -50,16 +50,22 @@ voor de achtergrond geldt: x-positie start twee keer de breedte (240x2)=460, y-p
 ### Uitlegvideo
 [![Bekijk de uitlegvideo: bewegende achtergrond maken in Scratch](https://embed-ssl.wistia.com/deliveries/01ed233a8cd042fdf6fb1d00b32a2b81.jpg?image_crop_resized=240x135)](https://scratch.wistia.com/medias/71rfiy7brh)
 
+
 <details>
 <summary>Achtergrond bewegen</summary>
-TODO: UITWERKEN 
+<img src="./achtergronden/CodeAchtergrond.png" alt="Achtergrond laten bewegen">
+<img src="./achtergronden/CodeAchtergrond2.png" alt="Achtergrond2 laten bewegen">
+
 </details>
 
 ## stap 2.4 (optioneel) Een achtergrond verschillende uiterlijken geven
+Dit doe je door een bij een sprint rechts te klikken op het uiterlijk en voor dupliceren te kiezen. Vervolgens pas je deze dit tweede uiterlijk aan. 
 
 <details>
 <summary>Achtergrond wisselen van uiterlijk</summary>
-TODO: UITWERKEN 
+<summary>Achtergrond tekenen</summary>
+<img src="./achtergronden/SprintAchtergrondUiterlijk2.png" alt="Uiterlijk Achtergrond2">
+</details>
 </details>
 
 # 3. Kerstman (10 minuten)
@@ -102,6 +108,8 @@ Zorg dat je de sprite sneeuwbal hebt toegevoegd aan je project.
 # 6. (optioneel) Levels, snelheid en gemiste cadeaus (10 minuten)
 We houden een score bij. Bij meer dan tien gevangen cadeaus gaat het level (en de snelheid van de pakjes omhoog). Als je te veel cadeaus mist dan is het game over. 
 > Het level, snelheid en aantalGemisteCadeaus houdt je bij in variabelen. Om de melding 'GAME OVER' op het scherm te krijgen gebruiken we een de code 'zend signaal'. Dit code-blok vind je 'Gebeurtenissen'
+
+LET OP! Kijk goed bij welke sprits je de code toevoegt
 
 <details>
 <summary>Levels, snelheid en gemiste cadeaus</summary>
