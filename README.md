@@ -29,7 +29,7 @@ Let op. We maken een achtergrond maar hiervoor gebruiken we een sprite. Dit doen
 ### Uitlegvideo
 [![Bekijk de uitlegvideo: achtergronden tekenen in Scratch](https://embed-ssl.wistia.com/deliveries/8f043d391e10ec55732a3ea95125b040.jpg?image_crop_resized=240x135)](https://scratch.wistia.com/medias/68u4qh2h7k)
 
-SCRATCH RESULTAAT OPNEMEN
+TODO: SCRATCH RESULTAAT OPNEMEN
 
 ## stap 2.2 achtergrond laten bewegen
 Om de achtergrond te laten bewegen, gaan we de sprite steeds een beetje opschuiven. Dit doen we door een herhaalblok te gebruiken en de x-positie steeds een beetje te veranderen. 
@@ -43,20 +43,16 @@ x-positie, y-positie (is altijd 0)
 ### Uitlegvideo
 [![Bekijk de uitlegvideo: bewegende achtergrond maken in Scratch](https://embed-ssl.wistia.com/deliveries/01ed233a8cd042fdf6fb1d00b32a2b81.jpg?image_crop_resized=240x135)](https://scratch.wistia.com/medias/71rfiy7brh)
 
-SCRATCH RESULTAAT OPNEMEN ACHTERGROND 
-
-<details>
-<summary>uitwerking: achtergrond bewegen (stap2)</summary>
-https://github.com/user-attachments/assets/ae6c3ab1-7d2a-4c36-baaf-4b65f56a91b1
-</details>
-
-
+TODO: SCRATCH RESULTAAT OPNEMEN ACHTERGROND 
 
 ## stap 2.4 (optioneel) Een achtergrond verschillende uiterlijken geven
 
+TODO: UITWERKEN
 
 # 3. Kerstman
 De kerstman mag door het hele scherm bewegen. We besturen de kerstman met de pijltjes toetsen. De kerstman kan alle kanten op bewegen met stapjes van 5.
+
+TODO: UITWERKEN 
 
 # 4. Cadeaus
 De cadeaus vliegen van rechts naar links. Dit doen ze steeds vanaf een ander positie. 
@@ -71,12 +67,18 @@ x-positie is altijd 0), y-positie
 |
 -- -180
 
+TODO: UITWERKEN
+
 # 5. (optioneel) Levels en gemiste cadeaus 
-TODO
+Als je te veel cadeaus mist dan is het game over. 
+> Om de melding 'GAME OVER' op het scherm te krijgen gebruiken we een de code 'zend signaal'. Dit code-blok vind je 'Gebeurtenissen'
+
+TODO: UITWERKEN
 
 # 6. (optioneel) Sneeuw 
 We gaan het laten sneeuwen. 
-> Om te zorgen voor heel veel sneeuw gaan we van de programmeerfunctie kloon gebruik. Deze functie vind je bij 'Besturen'.
+> Om te zorgen voor heel veel sneeuw gaan we van de programmeerfunctie kloon gebruik. Dit code-blok vind je bij 'Besturen'.
+
 
 
 
