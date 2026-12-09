@@ -106,6 +106,7 @@ We houden een score bij. Bij meer dan tien gevangen cadeaus gaat het level (en d
 <details>
 <summary>Levels, snelheid en gemiste cadeaus</summary>
 <img src="./toelichting/codePakjeMetLevelEnSnelheid.png" alt="De cadeaus vliegen door de lucht met levels een snelheid">
+<img src="./toelichting/KerstmanGAMEOVER.png" alt="GAME OVER">
 </details>
 
 # 7. Wat ontbreekt er nog? 
