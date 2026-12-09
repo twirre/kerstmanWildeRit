@@ -15,6 +15,7 @@ We gaan een spel maken waarbij de kerstman vliegt en cadeaus moet vangen. Dit pr
 |---|---|---|
 | Kerstman in zijn slee met cadeaus | [Kerstman.png](./sprites/Kerstman.png) | Nee
 | Cadeau 1 met een rode verpakking en een gele strik | [pakje1.png](./sprites/pakje1.png) | Nee
+| Sneeuwbal | [sneeuwbal.png](./sprites/sneeuwbal.png) |Ja
 | Elfje met vlindervleugels | [elfje.png](./sprites/elfje.png) |Ja
 | Elf met een rood-groene kerstoutfit | [kerstElf.png](./sprites/kerstElf.png) |Ja
 | Cadeau 2 met een rode verpakking, gele sterren en een groene strik | [pakje2.png](./sprites/pakje2.png) |Ja
@@ -56,21 +57,24 @@ TODO: UITWERKEN
 
 ## stap 2.4 (optioneel) Een achtergrond verschillende uiterlijken geven
 
-TODO: UITWERKEN
+<details>
+<summary>Achtergrond wisselen van uiterlijk</summary>
+TODO: UITWERKEN 
+</details>
 
 # 3. Kerstman (10 minuten)
 De kerstman mag door het hele scherm bewegen. We besturen de kerstman met de pijltjes toetsen. De kerstman kan alle kanten op bewegen met stapjes van 5.
 
-> Om de kerstm> an te besturen gebruik 'Gebeurtenis' en 'Beweging' code-blokken. 
+> Om de kerstman te besturen gebruik 'Gebeurtenis' en 'Beweging' code-blokken. Verder houden we de score bij. Dit doen we met een 'variabele score' deze maak je bij de 'Variabelen' code-blokken.
 
 <details>
 <summary>Kerstman besturing</summary>
-TODO: UITWERKEN 
+<img src="./toelichting/bewegingKerstMan.png" alt="laat de kerstman bewegen">
 </details>
 
 # 4. Cadeaus (20 minuten)
 De cadeaus vliegen van rechts naar links. Dit doen ze steeds vanaf een ander positie. 
-> We gebruiken een eigen gemaakt code-blok, om de positie van een nieuwe cadeau te bepalen. Dit code-blok kunnen we in onze eigen code hergebruiken. Dit code-blok vind je bij 'Mijn Blokken'. Verder houden we de score bij. Dit doen we met een 'variabele score' deze maak je bij de 'Variabelen' code-blokken.
+> We gebruiken een eigen gemaakt code-blok, om de positie van een nieuwe cadeau te bepalen. Dit code-blok kunnen we in onze eigen code hergebruiken. Dit code-blok vind je bij 'Mijn Blokken'. 
 
 <details>
 <summary>y-coordinaat bepaling, cadeautje</summary>
@@ -81,23 +85,37 @@ voor het cadeautje geldt: x-positie is altijd 0, y-positie zit tussen de -165 en
 
 <details>
 <summary>cadeaus met score</summary>
-TODO: UITWERKEN 
+<img src="./toelichting/codePakje.png" alt="De cadeaus vliegen door de lucht">
 </details>
 
 # 5. (optioneel) Sneeuw (10 minuten)
 We gaan het laten sneeuwen. 
 > Om te zorgen voor heel veel sneeuw gaan we van de programmeerfunctie kloon gebruik. Dit code-blok vind je bij 'Besturen'.
 
+Zorg dat je de sprite sneeuwbal hebt toegevoegd aan je project.
+
 <details>
 <summary>Sneeuw</summary>
-TODO: UITWERKEN 
+<img src="./toelichting/codeSneeuw.png" alt="laat de kerstman bewegen">
 </details>
 
-# 6. (optioneel) Levels en gemiste cadeaus (10 minuten)
-Als je te veel cadeaus mist dan is het game over. 
-> Om de melding 'GAME OVER' op het scherm te krijgen gebruiken we een de code 'zend signaal'. Dit code-blok vind je 'Gebeurtenissen'
+# 6. (optioneel) Levels, snelheid en gemiste cadeaus (10 minuten)
+We houden een score bij. Bij meer dan tien gevangen cadeaus gaat het level (en de snelheid van de pakjes omhoog). Als je te veel cadeaus mist dan is het game over. 
+> Het level, snelheid en aantalGemisteCadeaus houdt je bij in variabelen. Om de melding 'GAME OVER' op het scherm te krijgen gebruiken we een de code 'zend signaal'. Dit code-blok vind je 'Gebeurtenissen'
 
 <details>
-<summary>Levels en gemiste cadeaus</summary>
+<summary>Levels, snelheid en gemiste cadeaus</summary>
 TODO: UITWERKEN 
 </details>
+
+# 7. Wat ontbreekt er nog? 
+Bedenk zelf een mooie uitbreiding. 
+- [ ] Geluid kan de sfeer van je spel verbeteren. 
+- [ ] Maak het spel extra moeilijk. Misschien komen de pakjes wel van meerdere kanten?
+- [ ] Er zijn nog een paar sprits over die je kunt gebruiken. 
+- [ ] Of ..
+
+
+# 8 Credits
+- sprites gemaakt met AI
+- bewegende achtergrond met behulp van de videos van Wistia
