@@ -29,7 +29,10 @@ Let op. We maken een achtergrond maar hiervoor gebruiken we een sprite. Dit doen
 ### Uitlegvideo
 [![Bekijk de uitlegvideo: achtergronden tekenen in Scratch](https://embed-ssl.wistia.com/deliveries/8f043d391e10ec55732a3ea95125b040.jpg?image_crop_resized=240x135)](https://scratch.wistia.com/medias/68u4qh2h7k)
 
-TODO: SCRATCH RESULTAAT OPNEMEN
+<details>
+<summary>Achtergrond tekenen</summary>
+TODO: UITWERKEN 
+</details>
 
 ## stap 2.2 achtergrond laten bewegen
 Om de achtergrond te laten bewegen, gaan we de sprite steeds een beetje opschuiven. Dit doen we door een herhaalblok te gebruiken en de x-positie steeds een beetje te veranderen. 
@@ -40,14 +43,16 @@ Scratch kent de x-positie, zoals hieronder getekend. We willen de achtergrond va
 <summary>x-coordinaat bepaling, achtergrond</summary>
 <img src="./toelichting/XYcoordinatie.png" alt="X- en y-coordinaten in Scratch" width="500" height="500">
 
-x-positie, y-positie (is altijd 0)
-
+voor de achtergrond geldt: x-positie start twee keer de breedte (240x2)=460, y-positie (is altijd 0)
 </details>
 
 ### Uitlegvideo
 [![Bekijk de uitlegvideo: bewegende achtergrond maken in Scratch](https://embed-ssl.wistia.com/deliveries/01ed233a8cd042fdf6fb1d00b32a2b81.jpg?image_crop_resized=240x135)](https://scratch.wistia.com/medias/71rfiy7brh)
 
-TODO: SCRATCH RESULTAAT OPNEMEN ACHTERGROND 
+<details>
+<summary>Achtergrond bewegen</summary>
+TODO: UITWERKEN 
+</details>
 
 ## stap 2.4 (optioneel) Een achtergrond verschillende uiterlijken geven
 
@@ -56,33 +61,43 @@ TODO: UITWERKEN
 # 3. Kerstman (10 minuten)
 De kerstman mag door het hele scherm bewegen. We besturen de kerstman met de pijltjes toetsen. De kerstman kan alle kanten op bewegen met stapjes van 5.
 
+> Om de kerstm> an te besturen gebruik 'Gebeurtenis' en 'Beweging' code-blokken. 
+
+<details>
+<summary>Kerstman besturing</summary>
 TODO: UITWERKEN 
+</details>
 
 # 4. Cadeaus (20 minuten)
 De cadeaus vliegen van rechts naar links. Dit doen ze steeds vanaf een ander positie. 
-> We gebruiken een eigen gemaakt code-blok, om de positie van een nieuwe cadeau te bepalen. Dit code-blok kunnen we in onze eigen code hergebruiken. Dit code-blok vind je bij 'Mijn Blokken'
+> We gebruiken een eigen gemaakt code-blok, om de positie van een nieuwe cadeau te bepalen. Dit code-blok kunnen we in onze eigen code hergebruiken. Dit code-blok vind je bij 'Mijn Blokken'. Verder houden we de score bij. Dit doen we met een 'variabele score' deze maak je bij de 'Variabelen' code-blokken.
 
 <details>
 <summary>y-coordinaat bepaling, cadeautje</summary>
 <img src="./toelichting/XYcoordinatie.png" alt="X- en y-coordinaten in Scratch" width="500" height="500">
 
-x-positie is altijd 0, y-positie
-
+voor het cadeautje geldt: x-positie is altijd 0, y-positie zit tussen de -165 en 165
 </details>
 
-TODO: UITWERKEN  (10 minuten)
+<details>
+<summary>cadeaus met score</summary>
+TODO: UITWERKEN 
+</details>
 
-# 5. (optioneel) Levels en gemiste cadeaus 
-Als je te veel cadeaus mist dan is het game over. 
-> Om de melding 'GAME OVER' op het scherm te krijgen gebruiken we een de code 'zend signaal'. Dit code-blok vind je 'Gebeurtenissen'
-
-TODO: UITWERKEN  (10 minuten)
-
-# 6. (optioneel) Sneeuw 
+# 5. (optioneel) Sneeuw (10 minuten)
 We gaan het laten sneeuwen. 
 > Om te zorgen voor heel veel sneeuw gaan we van de programmeerfunctie kloon gebruik. Dit code-blok vind je bij 'Besturen'.
 
+<details>
+<summary>Sneeuw</summary>
+TODO: UITWERKEN 
+</details>
 
+# 6. (optioneel) Levels en gemiste cadeaus (10 minuten)
+Als je te veel cadeaus mist dan is het game over. 
+> Om de melding 'GAME OVER' op het scherm te krijgen gebruiken we een de code 'zend signaal'. Dit code-blok vind je 'Gebeurtenissen'
 
-
-
+<details>
+<summary>Levels en gemiste cadeaus</summary>
+TODO: UITWERKEN 
+</details>
