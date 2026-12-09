@@ -15,11 +15,10 @@ We gaan een spel maken waarbij de kerstman vliegt en cadeaus moet vangen. Dit pr
 |---|---|---|
 | Kerstman in zijn slee met cadeaus | [Kerstman.png](./sprites/Kerstman.png) | Nee
 | Cadeau 1 met een rode verpakking en een gele strik | [pakje1.png](./sprites/pakje1.png) | Nee
-| Achtergrond met een besneeuwd winterlandschap, bomen, maan en huis | [achtergrondKerst.png](./sprites/achtergrondKerst.png) |Ja
 | Elfje met vlindervleugels | [elfje.png](./sprites/elfje.png) |Ja
 | Elf met een rood-groene kerstoutfit | [kerstElf.png](./sprites/kerstElf.png) |Ja
 | Cadeau 2 met een rode verpakking, gele sterren en een groene strik | [pakje2.png](./sprites/pakje2.png) |Ja
-
+| Kerst Achtergrond (als alternatief voor het zelf tekenen) | [achtergrondKerst.png](./sprites/achtergrondKerst.png) |Ja
 
 # 2. Achtergrond
 We gaan een achtergrond maken, die we laten bewegen. Het maken van de achtergrond is de eerste stap. De tweede stap is het daadwerkelijk laten bewegen van de achergrond.
@@ -29,6 +28,8 @@ Let op. We maken een achtergrond maar hiervoor gebruiken we een sprite. Dit doen
 
 ### Uitlegvideo
 [![Bekijk de uitlegvideo: achtergronden tekenen in Scratch](https://embed-ssl.wistia.com/deliveries/8f043d391e10ec55732a3ea95125b040.jpg?image_crop_resized=240x135)](https://scratch.wistia.com/medias/68u4qh2h7k)
+
+SCRATCH RESULTAAT OPNEMEN
 
 ## stap 2.2 achtergrond laten bewegen
 Om de achtergrond te laten bewegen, gaan we de sprite steeds een beetje opschuiven. Dit doen we door een herhaalblok te gebruiken en de x-positie steeds een beetje te veranderen. 
@@ -42,12 +43,16 @@ x-positie, y-positie (is altijd 0)
 ### Uitlegvideo
 [![Bekijk de uitlegvideo: bewegende achtergrond maken in Scratch](https://embed-ssl.wistia.com/deliveries/01ed233a8cd042fdf6fb1d00b32a2b81.jpg?image_crop_resized=240x135)](https://scratch.wistia.com/medias/71rfiy7brh)
 
+SCRATCH RESULTAAT OPNEMEN ACHTERGROND 
+
 <details>
 <summary>uitwerking: achtergrond bewegen (stap2)</summary>
 https://github.com/user-attachments/assets/ae6c3ab1-7d2a-4c36-baaf-4b65f56a91b1
 </details>
 
-## stap 2.3 (optioneel) Een achtergrond verschillende uiterlijken geven
+
+
+## stap 2.4 (optioneel) Een achtergrond verschillende uiterlijken geven
 
 
 # 3. Kerstman
