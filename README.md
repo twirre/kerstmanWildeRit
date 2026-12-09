@@ -7,7 +7,8 @@ We gaan een spel maken waarbij de kerstman vliegt en cadeaus moet vangen. Dit pr
 1. Open [Scratch](https://scratch.mit.edu/).
 2. Klik op **Maak**.
 3. Verwijder de kat als je die niet wilt gebruiken.
-4. Download de sprites:
+4. Download de sprites (uit onderstaande tabel).
+5. Voeg de volgende de 'kerstman' en 'cadeau 1' toe als sprites aan je project, kies `Upload sprite` om onze eigen sprite te gebruiken.
 
 
 | Omschrijving | Bestand | Optioneel|
@@ -19,11 +20,6 @@ We gaan een spel maken waarbij de kerstman vliegt en cadeaus moet vangen. Dit pr
 | Elf met een rood-groene kerstoutfit | [kerstElf.png](./sprites/kerstElf.png) |Ja
 | Cadeau 2 met een rode verpakking, gele sterren en een groene strik | [pakje2.png](./sprites/pakje2.png) |Ja
 
-5. Voeg de volgende sprites toe, kies `Upload sprite` om onze eigen sprite te gebruiken :
-   - **Kerstman** (de speler);
-   - **Cadeau 1**;
-   - **Sneeuwbal** (het obstakel).
-
 
 # 2. Achtergrond
 We gaan een achtergrond maken, die we laten bewegen. Het maken van de achtergrond is de eerste stap. De tweede stap is het daadwerkelijk laten bewegen van de achergrond.
@@ -31,8 +27,8 @@ We gaan een achtergrond maken, die we laten bewegen. Het maken van de achtergron
 ## stap 2.1 achtergrond tekenen
 Let op. We maken een achtergrond maar hiervoor gebruiken we een sprite. Dit doen we omdat een sprite kan bewegen, een standaard speelveld in scratch kan niet bewegen. 
 
-UITLEG VIDEO
-https://scratch.wistia.com/medias/68u4qh2h7k
+### Uitlegvideo
+[![Bekijk de uitlegvideo: achtergronden tekenen in Scratch](https://embed-ssl.wistia.com/deliveries/8f043d391e10ec55732a3ea95125b040.jpg?image_crop_resized=240x135)](https://scratch.wistia.com/medias/68u4qh2h7k)
 
 ## stap 2.2 achtergrond laten bewegen
 Om de achtergrond te laten bewegen, gaan we de sprite steeds een beetje opschuiven. Dit doen we door een herhaalblok te gebruiken en de x-positie steeds een beetje te veranderen. 
@@ -43,8 +39,8 @@ x-positie, y-positie (is altijd 0)
 -480      -240      0         240       480
 |---------|---------|---------|---------|
 
-UITLEG VIDEO
-https://scratch.wistia.com/medias/71rfiy7brh
+### Uitlegvideo
+[![Bekijk de uitlegvideo: bewegende achtergrond maken in Scratch](https://embed-ssl.wistia.com/deliveries/01ed233a8cd042fdf6fb1d00b32a2b81.jpg?image_crop_resized=240x135)](https://scratch.wistia.com/medias/71rfiy7brh)
 
 <details>
 <summary>uitwerking: achtergrond bewegen (stap2)</summary>
