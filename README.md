@@ -85,7 +85,7 @@ voor het cadeautje geldt: x-positie is altijd 0, y-positie zit tussen de -165 en
 
 <details>
 <summary>cadeaus met score</summary>
-<img src="./toelichting/codePakje.png" alt="De cadeaus vliegen door de lucht">
+<img src="./toelichting/codePakje.png" alt="De cadeaus vliegen door de lucht met levels een snelheid">
 </details>
 
 # 5. (optioneel) Sneeuw (10 minuten)
@@ -105,7 +105,7 @@ We houden een score bij. Bij meer dan tien gevangen cadeaus gaat het level (en d
 
 <details>
 <summary>Levels, snelheid en gemiste cadeaus</summary>
-TODO: UITWERKEN 
+<img src="./toelichting/odePakjecodePakjeMetLevelEnSnelheid.png" alt="De cadeaus vliegen door de lucht met levels een snelheid">
 </details>
 
 # 7. Wat ontbreekt er nog? 
