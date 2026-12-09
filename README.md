@@ -53,7 +53,11 @@ voor de achtergrond geldt: x-positie start twee keer de breedte (240x2)=460, y-p
 
 <details>
 <summary>Achtergrond bewegen</summary>
+
+Code achtergrond 1   
 <img src="./achtergronden/CodeAchtergrond.png" alt="Achtergrond laten bewegen">
+
+Code achtergrond 2  
 <img src="./achtergronden/CodeAchtergrond2.png" alt="Achtergrond2 laten bewegen">
 
 </details>
