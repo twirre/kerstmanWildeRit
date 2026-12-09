@@ -2,16 +2,39 @@
 
 We gaan een spel maken waarbij de kerstman vliegt en cadeaus moet vangen. Dit project is in stappen op te bouwen. Als je de achtergrond en kerstman klaar hebt kun je zelf kiezen welke volgende stap je wilt maken.
 
-# Achtergrond
+# 1. Voorbereiding (10 minuten)
+
+1. Open [Scratch](https://scratch.mit.edu/).
+2. Klik op **Maak**.
+3. Verwijder de kat als je die niet wilt gebruiken.
+4. Download de sprites:
+
+
+| Omschrijving | Bestand | Optioneel|
+|---|---|---|
+| Kerstman in zijn slee met cadeaus | [Kerstman.png](./sprites/Kerstman.png) | Nee
+| Cadeau 1 met een rode verpakking en een gele strik | [pakje1.png](./sprites/pakje1.png) | Nee
+| Achtergrond met een besneeuwd winterlandschap, bomen, maan en huis | [achtergrondKerst.png](./sprites/achtergrondKerst.png) |Ja
+| Elfje met vlindervleugels | [elfje.png](./sprites/elfje.png) |Ja
+| Elf met een rood-groene kerstoutfit | [kerstElf.png](./sprites/kerstElf.png) |Ja
+| Cadeau 2 met een rode verpakking, gele sterren en een groene strik | [pakje2.png](./sprites/pakje2.png) |Ja
+
+5. Voeg de volgende sprites toe, kies `Upload sprite` om onze eigen sprite te gebruiken :
+   - **Kerstman** (de speler);
+   - **Cadeau 1**;
+   - **Sneeuwbal** (het obstakel).
+
+
+# 2. Achtergrond
 We gaan een achtergrond maken, die we laten bewegen. Het maken van de achtergrond is de eerste stap. De tweede stap is het daadwerkelijk laten bewegen van de achergrond.
 
-## stap 1: achtergrond tekenen
+## stap 2.1 achtergrond tekenen
 Let op. We maken een achtergrond maar hiervoor gebruiken we een sprite. Dit doen we omdat een sprite kan bewegen, een standaard speelveld in scratch kan niet bewegen. 
 
 UITLEG VIDEO
 https://scratch.wistia.com/medias/68u4qh2h7k
 
-## stap 2: achtergrond laten bewegen
+## stap 2.2 achtergrond laten bewegen
 Om de achtergrond te laten bewegen, gaan we de sprite steeds een beetje opschuiven. Dit doen we door een herhaalblok te gebruiken en de x-positie steeds een beetje te veranderen. 
 
 Scratch kent de x-positie, zoals hieronder getekend. We willen de achtergrond van links naar rechts laten bewegen. Dus van x-480 naar x=-480. Dit doen we met stapjes van 5. Omdat we van een hoog getal naar een laag getaal gaan zetten we er een min teken voor. Stapjes van -5.
@@ -28,13 +51,13 @@ https://scratch.wistia.com/medias/71rfiy7brh
 https://github.com/user-attachments/assets/ae6c3ab1-7d2a-4c36-baaf-4b65f56a91b1
 </details>
 
-## stap 3: Een achtergrond verschillende uiterlijken geven (optioneel)
+## stap 2.3 (optioneel) Een achtergrond verschillende uiterlijken geven
 
 
-# Kerstman
+# 3. Kerstman
 De kerstman mag door het hele scherm bewegen. We besturen de kerstman met de pijltjes toetsen. De kerstman kan alle kanten op bewegen met stapjes van 5.
 
-# cadeaus
+# 4. Cadeaus
 De cadeaus vliegen van rechts naar links. Dit doen ze steeds vanaf een ander positie. 
 > We gebruiken een eigen gemaakt code-blok, om de positie van een nieuwe cadeau te bepalen. Dit code-blok kunnen we in onze eigen code hergebruiken. Dit code-blok vind je bij 'Mijn Blokken'
 
@@ -47,10 +70,10 @@ x-positie is altijd 0), y-positie
 |
 -- -180
 
-# Levels en gemiste cadeaus (optioneel)
+# 5. (optioneel) Levels en gemiste cadeaus 
 TODO
 
-# Sneeuw (optioneel)
+# 6. (optioneel) Sneeuw 
 We gaan het laten sneeuwen. 
 > Om te zorgen voor heel veel sneeuw gaan we van de programmeerfunctie kloon gebruik. Deze functie vind je bij 'Besturen'.
 
