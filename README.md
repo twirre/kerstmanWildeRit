@@ -129,6 +129,6 @@ Bedenk zelf een mooie uitbreiding.
 - [ ] Of ..
 
 
-# 8 Credits
+# Credits
 - sprites gemaakt met AI
 - bewegende achtergrond met behulp van de videos van Wistia
